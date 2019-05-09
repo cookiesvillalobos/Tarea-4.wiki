@@ -1,0 +1,3 @@
+Este tipo de programación se puede utilizar por ejemplo para llegar de un punto a otro. A diferencia de los codiciosos busca la forma más óptima de llegar a la solución. 
+Ejemplo es el backtracking. Un algoritmo de pathfinding donde se va revisando el mapa de forma recursiva cada vez que se avanza buscando cual es el siguiente movimiento que lo lleva al final del laberinto de la forma más rápida y sin pasar por los obstáculos.
+Así mismo el A* va calculando el costo que le lleva ir de un lado a otro y verifica cual es el más fácil y ese camino es el que usa en cada iteración.
