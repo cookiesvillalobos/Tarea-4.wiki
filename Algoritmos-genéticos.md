@@ -1,0 +1,3 @@
+Para el algoritmo genético a cada personaje se le crea un gen donde cada espacio de este tiene un valor entre 1 y 10. Donde el 1 es el gen perfecto. Para calcular el fitness de cada uno lo que se hace es determinar la cantidad de 1 que tiene y ese es el fitness. 
+Además al final de cada "oleada" se determina el fitness global y se toman los dos personajes con mayor fitness y estos se reproducen. Se toma la primera mitad de uno y la segunda mitad del otro. Seguidamente se elimina un sujeto random de la población total y se añade el nuevo. 
+Recursivamente se hace y se nota como aumenta el fitness de la población
