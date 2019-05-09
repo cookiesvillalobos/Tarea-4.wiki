@@ -1,0 +1,2 @@
+Estos algoritmos buscan dividir en pequeños y pequeños y más pequeños subproblemas que luego poco a poco se van resolviendo. Un ejemplo muy claro es la sucesión de Fibonnacci. 
+Se va desarrollando hasta llegar a Fb(0) o Fb(1), dado que son valores que se conocen previamente y luego estos nada más se suman según corresponda, solucionando los subproblemas y se llega a la solución mayor
