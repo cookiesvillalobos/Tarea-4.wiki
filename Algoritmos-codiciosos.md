@@ -1,0 +1,2 @@
+Son algoritmos donde cada decisión que se toma no se hace pensando en el futuro. Si no más bien en que nos lleve a terminar la tarea más rapidamente y llegar a una solución. Sin importar el costo.
+Por ejemplo cuando se hace el horario de clases. Se podrían comenzar a matricular según la hora de inicio sin importar su hora de finalización. Pero al final cuando se verifique solo podrá cursar aquellas que no choquen en horas iguales.
